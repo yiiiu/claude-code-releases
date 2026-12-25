@@ -15,7 +15,7 @@
 | 产品 | 最新版本 | 发布日期 | 下载 |
 |------|---------|----------|------|
 | **Claude Code CLI** | `v2.1.358` | 2026-12-24 | [Release](../../releases/tag/v2.1.358) |
-| **Claude Desktop App** | `v19.56994.1` | 2026-12-23 | [Release](../../releases/tag/desktop-v19.56994.1) |
+| **Claude Desktop App** | `v20.3155.1` | 2026-12-25 | [Release](../../releases/tag/desktop-v20.3155.1) |
 <!-- LATEST_VERSIONS_END -->
 
 前往 [Releases](../../releases) 页面查看所有历史版本。按 Tag 前缀区分：`v*` 为 CLI，`desktop-v*` 为 Desktop。
